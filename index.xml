@@ -28,5 +28,13 @@
       <description>&lt;p&gt;Tai yra pirmasis mano Hugo tinklalapio įrašas.&lt;/p&gt;
 &lt;p&gt;Šis puslapis sukurtas laboratorinio darbo metu naudojant Hugo ir Git.&lt;/p&gt;</description>
     </item>
+    <item>
+      <title>Savarankiška užduotis</title>
+      <link>https://degutyteaiste-ctrl.github.io/savarankiska-uzduotis/</link>
+      <pubDate>Sun, 10 May 2026 00:00:00 +0300</pubDate>
+      <guid>https://degutyteaiste-ctrl.github.io/savarankiska-uzduotis/</guid>
+      <description>&lt;p&gt;Šis puslapis sukurtas kaip savarankiškos laboratorinio darbo užduoties dalis.&lt;/p&gt;
+&lt;p&gt;Jame parodyta, kad Hugo tinklalapio struktūra buvo pakeista pridedant naują meniu punktą ir jam atitinkantį puslapį.&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>
